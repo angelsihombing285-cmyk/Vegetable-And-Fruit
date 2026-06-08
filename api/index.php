@@ -421,7 +421,7 @@ if (isset($dataKomentarRaw['table']['rows'])) {
             btnKirim.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Mengirim...';
 
             // --- PASTE LINK DARI SHEET.BEST KAMU DI BAWAH INI ---
-            const urlSheetBest = "https://api.sheetbest.com/sheets/b7e55abb-fece-44dd-aea5-7a2cd3056496/tabs/KOMENTAR";
+            const urlSheetBest = "https://api.sheetbest.com/sheets/b7e55abb-fece-44dd-aea5-7a2cd3056496";
 
             // Menyusun data sesuai dengan header di Google Sheets
             const dataKomentar = {
