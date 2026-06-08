@@ -34,7 +34,7 @@ function fetchGoogleSheetData($url) {
 }
 
 // 1. Fetch Data Menu (Dengan Anti-Cache)
-$urlMenu = "https://docs.google.com/spreadsheets/d/1p74nKGJfQG5oRGhYI8KMXmUCSKyLtt9iK8y06B1q2SE/gviz/tq?tqx=out:json&sheet=MENU&nocache=" . time();
+$urlMenu = "https://docs.google.com/spreadsheets/d/1p74nKGJfQG5oRGhYI8KMXmUCSKyLtt9iK8y06B1q2SE/gviz/tq?tqx=out:json&sheet=PRODUK&nocache=" . time();
 $dataMenuRaw = fetchGoogleSheetData($urlMenu);
 
 $menuByCategory = [];
